@@ -1,0 +1,15 @@
+{
+  "name": "sortroom",
+  "description": "SortRoom's plugin for Claude Code.",
+  "owner": {
+    "name": "TrueAgent",
+    "email": "help@sortroom.com.au"
+  },
+  "plugins": [
+    {
+      "name": "sortroom",
+      "source": "./",
+      "description": "Work your SortRoom accounts payable from Claude: check and approve supplier invoices, clear the queue, fix what is stuck, and set up a new business."
+    }
+  ]
+}

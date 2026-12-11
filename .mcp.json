@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sortroom": {
+      "type": "http",
+      "url": "https://app.sortroom.com.au/api/mcp"
+    }
+  }
+}
