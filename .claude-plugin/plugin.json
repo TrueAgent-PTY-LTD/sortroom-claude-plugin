@@ -2,7 +2,7 @@
   "name": "sortroom",
   "displayName": "SortRoom",
   "description": "Work your SortRoom accounts payable from Claude: check and approve supplier invoices, clear the queue, fix what is stuck, and set up a new business.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "author": {
     "name": "TrueAgent",
     "email": "help@sortroom.com.au",
@@ -10,6 +10,9 @@
   },
   "homepage": "https://www.sortroom.com.au",
   "privacyPolicyUrl": "https://www.sortroom.com.au/privacy",
+  "termsOfServiceUrl": "https://www.sortroom.com.au/terms",
+  "documentationUrl": "https://www.sortroom.com.au/ai-assistants",
+  "supportUrl": "mailto:help@sortroom.com.au",
   "icon": ".claude-plugin/icon.png",
   "repository": "https://github.com/TrueAgent-PTY-LTD/sortroom-claude-plugin",
   "license": "MIT",
