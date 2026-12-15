@@ -32,7 +32,7 @@ Follow the checklist's order. Each step has a reference page with the detail: re
 2. **Companies.** One per legal entity, each bound to its organisation. `references/companies.md`
 3. **Invoices arriving.** The admin chooses: connect an existing inbox, or forward to a SortRoom intake address; then which company each address is for. `references/mail.md`
 4. **Suppliers.** The mapping table, and payment terms and coding defaults for the biggest suppliers. `references/suppliers.md`
-5. **Approvals.** Who approves, and approval tags if the business uses tags. `references/approvals.md`
+5. **Approvals.** Who approves, and approval tags if the business uses tags (the set-up-your-tags skill walks through them). `references/approvals.md`
 6. **The team.** Invite people with the right role. `references/team.md`
 7. **Purchase orders.** Only if `get_order_settings` answers; otherwise skip without mentioning it.
 8. **The test run.** A real invoice from arrival to posted. `references/test-run.md`
