@@ -34,6 +34,26 @@ and then a page that asks you to allow Claude. Nothing works until you sign in a
 | `whats-waiting-on-me` | Shows an approver what is waiting for them and helps them approve or send back each one. |
 | `fix-whats-stuck` | Finds failed posts, connections that need a reconnect, intake problems and bank details checks. |
 
+## What Claude can change through SortRoom
+
+The connector's tools act as you, with your access in SortRoom. Besides reading, they can:
+
+- **Send:** email a supplier to send an invoice back or to resend missing invoices, email purchase
+  orders to suppliers, and email invitations to new team members.
+- **Publish:** approving an invoice can post the bill to Xero or QuickBooks Online, and approving a
+  purchase order can send it to Xero and the supplier. Claude can also create a supplier's contact
+  in Xero.
+- **Delete:** move invoices to the bin, delete comments, and remove coding rules, company aliases
+  and mailbox addresses.
+- **Change access:** invite people as approvers, viewers or requesters, change their role and what
+  they can see, and change who approves invoices. Claude can't make anyone an admin, and admins are
+  emailed when an assistant changes people or approvers.
+- **Pay:** nothing. SortRoom never pays a bill or moves money.
+
+Claude can also change settings, such as how bills post and which addresses mail comes in on. The
+tools that are hard to undo are marked as destructive, which Claude uses to decide when to ask you
+first.
+
 ## What the plugin sends and runs
 
 - It runs no code on your computer. It has no hooks, commands or scripts.
