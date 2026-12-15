@@ -24,7 +24,7 @@ In Claude, find SortRoom in the directory and add it. In Claude Code, run:
 `https://app.sortroom.com.au/api/mcp`. The first time you use it, Claude opens SortRoom's sign-in
 and then a page that asks you to allow Claude. Nothing works until you sign in and allow it.
 
-**Five skills** that show Claude how to use SortRoom's tools for common jobs:
+**Six skills** that show Claude how to use SortRoom's tools for common jobs:
 
 | Skill | What it does |
 | --- | --- |
@@ -32,6 +32,7 @@ and then a page that asks you to allow Claude. Nothing works until you sign in a
 | `onboard-your-companies` | Takes an admin through setup, from connecting Xero or QuickBooks to a first invoice posted. |
 | `work-the-queue` | Works through the Needs you lane with an admin, checking and fixing each invoice. |
 | `whats-waiting-on-me` | Shows an approver what is waiting for them and helps them approve or send back each one. |
+| `set-up-your-tags` | Takes an admin through setting up approval tags, from how they approve today to tags that ask the right people. |
 | `fix-whats-stuck` | Finds failed posts, connections that need a reconnect, intake problems and bank details checks. |
 
 ## What Claude can change through SortRoom
